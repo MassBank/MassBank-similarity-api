@@ -3,7 +3,7 @@ name = "massbank-similarity-api"
 version = "1.9.0.dev0"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    "connexion[swagger-ui]==2.14.2",
+    "connexion[swagger-ui]==3.4.0",
     "python-dateutil",
     "flask<2.3",
     "flask-cors",
